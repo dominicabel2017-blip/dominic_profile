@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>personal profile</title>
+    <link rel="Stylesheet" href="styles.css">
+    <style>
+        body{
+            font-family:'open Sans', sans-serif;
+        }
+        p{
+            font-size: 30px;
+            line-height: 1.5;
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h1{
+            color: #3498db;
+            margin-top: 0;
+            font-size: 36px;
+            font-weight: bold;
+            text-align: center;
+        }
+        th{
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        td{
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">   About Me   </a></li>
+                <li><a href="#hobbies">hobbies</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h1>About Me</h1>
+            <p>Hello, I'm <span style="color:#2124d1;">DOMINIC ABEL,</span><br> a passionate learner and developer.</p>
+            <img src="C:\Users\DOMINIQUE\Desktop\DOMINIC ABEL_KASU-SCE-21-CSC-1028\Image\image1.jpg" ait="profile picture" style="object-fit:cover; justify-content:center; width: 300px; height: 300px; border-radius:50%">
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <td>DOMINIC ABEL</td>
+                </tr>
+                <tr>
+                    <th>Age</th>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <th>Occupation</th>
+                    <td>Student/developer</td>
+                </tr>
+                <tr>
+                    <th>Institution</th>
+                    <td>Kaduna State University(KASU)<br><a href="https://www.kasu.edu.ng" target="_blank">KASU PORTAL</a></td>
+                </tr>
+                <tr>
+                    <th>Faculty</th>
+                    <td>Science</td>
+                </tr>
+                <tr>
+                    <th>Department</th>
+                    <td>Computer Science</td>
+                </tr>
+                <tr>
+                    <th>Level</th>
+                    <td>300</td>
+                </tr>
+                <tr>
+                    <th>Reg. Number</th>
+                    <td>KASU/SCE/21/CSC/1028</td>
+                </tr>
+                
+            </table>
+        </section>
+        <section id="hobbies" >
+            <h1>Hobbies</h1>
+            <ul style="justify-content:space-between; font-family: 'Times New Roman', Times, serif; font-size: 25px; display:flex; flex-wrap:wrap;">
+                <li>reading</li>
+                <li>coding</li>
+                <li>traveling</li>
+            </ul>
+            <div class="hobby-images">
+                <img src="C:\Users\DOMINIQUE\Desktop\DOMINIC ABEL_KASU-SCE-21-CSC-1028\Image\reading.jpg" alt="reading">
+                <img src="C:\Users\DOMINIQUE\Desktop\DOMINIC ABEL_KASU-SCE-21-CSC-1028\Image\coding.jpg" alt="reading">
+                <img src="C:\Users\DOMINIQUE\Desktop\DOMINIC ABEL_KASU-SCE-21-CSC-1028\Image\traveling.jpg" alt="traveling">
+            </div>
+        </section>
+        <section id="contact">
+            <h1>Get in Touch</h1>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br><br>
+                <label for="message">Message</label>
+                <textarea id="message" name="message"></textarea><br><br>
+                <input type="submit" value="Send">
+            </form>
+        </section>
+    </main>
+    <div class="image">
+        <a href="#">Jump to the top</a>
+    </div>
+    <footer style="background-color: #000000; color: #fff; padding-bottom: 1px; text-align: center;">
+        <p style="color: #fff;">&copy; 2025 DOMINIC</p>
+    </footer>
+</body>
+</html>
